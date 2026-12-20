@@ -1,2 +1,2 @@
-# NewayMC-s-City-Generator
+# NewayMC's CityGenerator
 City Generator for Minecraft Neoforge
